@@ -1,0 +1,17 @@
+#EXTM3U
+# Playlist template for IBO Player
+# Replace each placeholder with a DIRECT, authorised stream URL.
+# Broadcaster website pages and YouTube watch-page URLs are not necessarily
+# compatible with M3U players.
+
+# UK
+#EXTINF:-1 group-title="UK",UK Channel 1
+https://REPLACE-WITH-AUTHORISED-DIRECT-STREAM-URL
+
+# Afghanistan
+#EXTINF:-1 group-title="Afghanistan",Afghan Channel 1
+https://REPLACE-WITH-AUTHORISED-DIRECT-STREAM-URL
+
+# Pakistan
+#EXTINF:-1 group-title="Pakistan",Pakistan Channel 1
+https://REPLACE-WITH-AUTHORISED-DIRECT-STREAM-URL
